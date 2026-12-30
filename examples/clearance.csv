@@ -1,0 +1,4 @@
+name,sign,nominal,lower,upper
+housing,+,50,-0.10,0.10
+spacer,+,20,-0.05,0.05
+shaft,-,40,-0.10,0.10

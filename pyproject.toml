@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tolerance-stack-cli"
+version = "0.1.0"
+description = "Exact decimal worst-case linear tolerance stack calculations from CSV"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Tolerance Stack CLI contributors"}]
+keywords = ["tolerance", "mechanical-engineering", "assembly", "csv", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+tolerance-stack = "tolerance_stack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
